@@ -1,3 +1,6 @@
 [
- {"nom": "Grim Gardener", "max": 20}
+ {"nom": "Grim Gardener", "max": 26.5},
+ {"nom": "Infectia", "max": 10.6},
+ {"nom": "Transfiguration Flower", "max": 10.6},
+ {"nom": "Soulshard Stem", "max": 10.6}
 ]
